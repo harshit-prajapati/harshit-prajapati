@@ -26,4 +26,4 @@ MSc student in **Data & Computational Science at University College Dublin** (Se
 > More projects are on the way. Older repositories here are early learning exercises.
 
 ## Get in touch
-Connect with me on LinkedIn (add your link here) or through the email on my GitHub profile.
+Connect with me on LinkedIn (https://www.linkedin.com/in/harshitprajapati/) or through the email on my GitHub profile.
