@@ -1,6 +1,6 @@
 # Hi, I'm Harshit Prajapati 👋
 
-MSc student in **Data & Computational Science at University College Dublin** (Sep 2026 – Aug 2027), with a BE in Computer Science from CMR Institute of Technology (First Class with Distinction). Previously a **Product Developer Intern at Epicor** and a **Full Stack Developer Intern at nBase2**.
+MSc student in **Data & Computational Science at University College Dublin** (Sep 2026 – Aug 2027), with a BE in Computer Science from CMR Institute of Technology (First Class with Distinction). Previously a **Product Developer at Epicor** and a **Full Stack Developer Intern at nBase2**.
 
 📍 Dublin, Ireland
 🔎 Looking for a **summer 2027 internship** and **graduate roles from September 2027** in software engineering, QA / test automation, and data.
